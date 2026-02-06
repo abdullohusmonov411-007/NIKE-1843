@@ -1,0 +1,10 @@
+@font-face {
+    font-family: 'Roboto';
+   src: url(../fonts/Roboto_Condensed-Regular.ttf);
+   font-weight: 400;
+}
+@font-face {
+    font-family: 'Roboto';
+   src: url(../fonts/Roboto_Condensed-Bold.ttf);
+   font-weight: 700;
+}
